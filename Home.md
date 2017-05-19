@@ -1,4 +1,6 @@
-Welcome to the bliniBot wiki!
+Welcome to the Blini Bot wiki!
+
+* [Command List](https://github.com/jzauderer/bliniBot/wiki/Command-List)
 
 ___
 **What is Blini Bot?**
